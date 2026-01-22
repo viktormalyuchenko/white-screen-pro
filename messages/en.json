@@ -1,0 +1,128 @@
+{
+  "Navigation": {
+    "colors": "Colors",
+    "pranks": "Pranks",
+    "updates": "Updates",
+    "screensavers": "Screensavers",
+    "about": "About",
+    "privacy": "Privacy"
+  },
+  "Index": {
+    "heroTitle": "Professional Screen Utilities",
+    "heroSubtitle": "White screen for lighting, dead pixel test, realistic pranks, and stylish screensavers — all in one place.",
+    "startWhite": "Open White Screen",
+    "startBlack": "Black Screen",
+    "paletteTitle": "Quick Palette",
+    "categoryLabel": "Category",
+    "readyLabel": "Ready to use",
+    "seoTitle": "Why use screen tools?",
+    "faqTitle": "Questions & Answers",
+    "seoSection": {
+      "monitorTitle": "Monitor Testing",
+      "monitorText": "White, black, and RGB color screens allow you to instantly find dead pixels or check the backlight uniformity of your new display before buying it in a store.",
+      "privacyTitle": "Security and Privacy",
+      "privacyText": "Use a black screen to instantly hide monitor content from prying eyes without turning off the computer or putting it into sleep mode."
+    },
+    "faq": {
+      "downloadQ": "Do I need to download anything?",
+      "downloadA": "No, Screen.Viktoor works entirely in the browser as a Web App. All tools are available instantly without installing additional software on your PC or smartphone.",
+      "resQ": "Is 4K and 8K supported?",
+      "resA": "Yes, our tools automatically adapt to your device's physical resolution, including Apple Retina displays, 2K, 4K, and even 8K panels."
+    }
+  },
+  "Tools": {
+    "white-screen": "White Screen",
+    "black-screen": "Black Screen",
+    "red-screen": "Red Screen",
+    "green-screen": "Green Screen",
+    "blue-screen": "Blue Screen",
+    "yellow-screen": "Yellow Screen",
+    "orange-screen": "Orange Screen",
+    "pink-screen": "Pink Screen",
+    "purple-screen": "Purple Screen",
+    "zoom-screen": "Zoom Lighting",
+    "matrix": "Matrix Rain",
+    "broken-screen": "Broken Screen",
+    "dvd": "Bouncing DVD",
+    "hacker-typer": "Hacker Typer",
+    "insects": "Insects on Screen",
+    "windows-11-update": "Windows 11 Update",
+    "windows-10-update": "Windows 10 Update",
+    "macos-update": "macOS Update",
+    "ubuntu-update": "Ubuntu Update",
+    "white-noise": "TV White Noise",
+    "clock": "Digital Clock",
+    "flip-clock": "Flip Clock",
+    "virus": "Virus Alert",
+    "bsod": "Blue Screen of Death"
+  },
+  "Seo": {
+    "defaultText": "Our service provides a professional full-screen tool for configuring and testing your monitor. Use it for dead pixel search, color calibration, or as a soft light source.",
+    "howToTitle": "How to use this tool",
+    "faqTitle": "Questions & Answers",
+    "white-screen": {
+      "text": "Pure white screen for testing dead pixels, cleaning your display, or using as a soft light source for video calls.",
+      "useCase1": "Dead Pixel Test",
+      "useCase2": "Soft Lighting",
+      "useCase3": "Display Cleaning"
+    },
+    "broken-screen": {
+      "text": "Realistic cracked monitor simulation. Great for pranking friends by creating a full-screen broken glass effect.",
+      "useCase1": "Prank Friends",
+      "useCase2": "Visual Effects",
+      "useCase3": "Video Content"
+    },
+    "windows-11-update": {
+      "text": "An exact replica of the Windows 11 update screen. Perfect for harmless pranks in the office.",
+      "useCase1": "Office Prank",
+      "useCase2": "Video Background",
+      "useCase3": "System Aesthetics"
+    },
+    "stepDescription": "Adjust the screen parameters in the right panel, choose a suitable color or mode, and go full screen."
+  },
+  "Footer": {
+    "description": "The ultimate collection of online tools for monitors, screens, and professional lighting.",
+    "sections": {
+      "links": "Quick Links",
+      "legal": "Legal"
+    },
+    "copyright": "All rights reserved. Enjoy the best screen tools.",
+    "links": {
+      "about": "About Us",
+      "privacy": "Privacy Policy",
+      "terms": "Terms"
+    }
+  },
+  "ToolPage": {
+    "sidebarPalette": "Palette",
+    "sidebarTools": "Tools",
+    "sidebarSimilar": "Similar",
+    "settingsTitle": "Settings",
+    "fullscreenBtn": "Full Screen Mode",
+    "onlineTool": "online tool",
+    "allDevicesTitle": "Available on all devices",
+    "allDevicesText": "Screen.Viktoor works in any modern browser. Use it on PC, tablet, or smartphone without downloading apps.",
+    "exploreTitle": "Explore other tools",
+    "exploreSubtitle": "Try other categories of tools available on our service.",
+    "labels": {
+      "color": "Color",
+      "speed": "Speed",
+      "count": "Count",
+      "progress": "Progress",
+      "duration": "Duration",
+      "resolution": "Resolution",
+      "download": "Download Image"
+    },
+    "noAds": "No Ads",
+    "noLogin": "No Login",
+    "configTitle": "Configuration"
+  },
+  "Faq": {
+    "q1": "How to enable full screen mode?",
+    "a1": "Click the 'Full Screen' button in the center of the screen. The browser will request permission to enter full screen mode.",
+    "q2": "Is it free?",
+    "a2": "Yes, all tools on our site are completely free and available without registration.",
+    "q3": "Is it safe to use prank screens?",
+    "a3": "Absolutely. These are just visual effects in the browser that do not make any changes to your system."
+  }
+}

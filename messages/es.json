@@ -1,0 +1,128 @@
+{
+  "Navigation": {
+    "colors": "Colores",
+    "pranks": "Bromas",
+    "updates": "Actualizaciones",
+    "screensavers": "Salvapantallas",
+    "about": "Nosotros",
+    "privacy": "Privacidad"
+  },
+  "Index": {
+    "heroTitle": "Utilidades de Pantalla Profesionales",
+    "heroSubtitle": "Pantalla blanca para iluminación, prueba de píxeles, bromas realistas y salvapantallas — todo en un solo lugar.",
+    "startWhite": "Abrir Pantalla Blanca",
+    "startBlack": "Pantalla Negra",
+    "paletteTitle": "Paleta Rápida",
+    "categoryLabel": "Categoría",
+    "readyLabel": "Listo para usar",
+    "seoTitle": "¿Por qué usar herramientas de pantalla?",
+    "faqTitle": "Preguntas y Respuestas",
+    "seoSection": {
+      "monitorTitle": "Prueba de Monitores",
+      "monitorText": "Las pantallas blanca, negra и RGB permiten encontrar píxeles muertos o comprobar la uniformidad de la retroiluminación de su pantalla antes de comprarla.",
+      "privacyTitle": "Seguridad y Privacidad",
+      "privacyText": "Utilice una pantalla negra para ocultar el contenido del monitor de miradas indiscretas sin apagar el ordenador ni ponerlo en modo de suspensión."
+    },
+    "faq": {
+      "downloadQ": "¿Necesito descargar algo?",
+      "downloadA": "No, Screen.Viktoor funciona en el navegador como una Web App. Todas las herramientas están disponibles sin instalar software en su PC o smartphone.",
+      "resQ": "¿Es compatible con 4K y 8K?",
+      "resA": "Sí, nuestras herramientas se adaptan a la resolución de su dispositivo, incluyendo pantallas Retina, 2K, 4K y 8K."
+    }
+  },
+  "Tools": {
+    "white-screen": "Pantalla Blanca",
+    "black-screen": "Pantalla Negra",
+    "red-screen": "Pantalla Roja",
+    "green-screen": "Pantalla Verde",
+    "blue-screen": "Pantalla Azul",
+    "yellow-screen": "Pantalla Amarilla",
+    "orange-screen": "Pantalla Naranja",
+    "pink-screen": "Pantalla Rosa",
+    "purple-screen": "Pantalla Morada",
+    "zoom-screen": "Luz para Zoom",
+    "matrix": "Lluvia Matrix",
+    "broken-screen": "Pantalla Rota",
+    "dvd": "DVD Rebotando",
+    "hacker-typer": "Código Hacker",
+    "insects": "Insectos",
+    "windows-11-update": "Actualización Win 11",
+    "windows-10-update": "Actualización Win 10",
+    "macos-update": "Actualización macOS",
+    "ubuntu-update": "Actualización Ubuntu",
+    "white-noise": "Ruido Blanco TV",
+    "clock": "Reloj Digital",
+    "flip-clock": "Reloj Flip",
+    "virus": "Alerta de Virus",
+    "bsod": "Pantalla Azul"
+  },
+  "Seo": {
+    "defaultText": "Nuestro servicio proporciona una herramienta profesional de pantalla completa para configurar y probar su monitor. Úselo para buscar píxeles muertos, calibrar el color o как fuente de luz suave.",
+    "howToTitle": "Cómo usar esta herramienta",
+    "faqTitle": "Preguntas y Respuestas",
+    "white-screen": {
+      "text": "Pantalla blanca pura para probar píxeles muertos, limpiar su monitor o usarla como fuente de luz suave para videollamadas.",
+      "useCase1": "Prueba de Píxeles",
+      "useCase2": "Luz Suave",
+      "useCase3": "Limpieza de Monitor"
+    },
+    "broken-screen": {
+      "text": "Simulación realista de monitor agrietado. Excelente para bromear con amigos con un efecto de cristal roto.",
+      "useCase1": "Bromas",
+      "useCase2": "Efectos Visuales",
+      "useCase3": "Contenido de Video"
+    },
+    "windows-11-update": {
+      "text": "Réplica exacta de la pantalla de actualización de Windows 11. Perfecto para bromas inofensivas.",
+      "useCase1": "Broma de Oficina",
+      "useCase2": "Fondo de Video",
+      "useCase3": "Estética"
+    },
+    "stepDescription": "Ajuste las configuraciones en el panel derecho, elija el color o modo deseado y expándalo a pantalla completa para usar."
+  },
+  "Footer": {
+    "description": "La mejor colección de herramientas en línea para monitores, pantallas e iluminación profesional.",
+    "sections": {
+      "links": "Enlaces",
+      "legal": "Legal"
+    },
+    "copyright": "Todos los derechos reservados. Disfruta de las mejores herramientas de pantalla.",
+    "links": {
+      "about": "Sobre nosotros",
+      "privacy": "Privacidad",
+      "terms": "Términos"
+    }
+  },
+  "ToolPage": {
+    "sidebarPalette": "Paleta",
+    "sidebarTools": "Herramientas",
+    "sidebarSimilar": "Similares",
+    "settingsTitle": "Configuración",
+    "fullscreenBtn": "Modo Pantalla Completa",
+    "onlineTool": "herramienta en línea",
+    "allDevicesTitle": "Disponible en todos los dispositivos",
+    "allDevicesText": "Screen.Viktoor funciona en cualquier navegador moderno. Úsalo en PC, tableta o smartphone sin descargar aplicaciones.",
+    "exploreTitle": "Explorar otras herramientas",
+    "exploreSubtitle": "Prueba otras categorías de herramientas disponibles en nuestro servicio.",
+    "labels": {
+      "color": "Color",
+      "speed": "Velocidad",
+      "count": "Conteo",
+      "progress": "Progreso",
+      "duration": "Duración",
+      "resolution": "Resolución",
+      "download": "Descargar Imagen"
+    },
+    "noAds": "Sin Anuncios",
+    "noLogin": "Sin Registro",
+    "configTitle": "Configuración"
+  },
+  "Faq": {
+    "q1": "¿Cómo habilitar el modo de pantalla completa?",
+    "a1": "Haga clic en el botón 'Pantalla Completa' en el centro de la pantalla. El navegador solicitará permiso para cambiar al modo de pantalla completa.",
+    "q2": "¿Es gratuito?",
+    "a2": "Sí, todas las herramientas de nuestro sitio son completamente gratuitas y disponibles sin registro.",
+    "q3": "¿Es seguro usar pantallas de bromas?",
+    "a3": "Absolutamente. Estos son solo efectos visuales en el navegador que no realizan cambios en su sistema."
+  }
+}
