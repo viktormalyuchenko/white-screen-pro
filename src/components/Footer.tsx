@@ -64,11 +64,15 @@ export default function Footer() {
             {t("Footer.sections.legal")}
           </h4>
           <ul className="space-y-4 text-slate-500 font-bold text-sm">
-            <li className="hover:text-blue-600 cursor-pointer transition">
-              {t("Footer.links.about")}
+            <li>
+              <Link href="/about" className="hover:text-blue-600 transition">
+                {t("Footer.links.about")}
+              </Link>
             </li>
-            <li className="hover:text-blue-600 cursor-pointer transition">
-              {t("Footer.links.privacy")}
+            <li>
+              <Link href="/privacy" className="hover:text-blue-600 transition">
+                {t("Footer.links.privacy")}
+              </Link>
             </li>
           </ul>
         </div>

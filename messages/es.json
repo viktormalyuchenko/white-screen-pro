@@ -80,6 +80,32 @@
     },
     "stepDescription": "Ajuste las configuraciones en el panel derecho, elija el color o modo deseado y expándalo a pantalla completa para usar."
   },
+  "StepTemplates": {
+    "colors": {
+      "s1": "Elige un tono",
+      "d1": "Usa la paleta para elegir el {tool} perfecto o configura tu propio color mediante el código HEX.",
+      "s2": "Ajusta el tamaño",
+      "d2": "Elige la resolución (1080p, 2K o 4K) que mejor se adapte a tu monitor para una prueba de calidad.",
+      "s3": "Inicia la prueba",
+      "d3": "Expande la pantalla a monitor completo para buscar píxeles muertos o usarla como fuente de luz."
+    },
+    "updates": {
+      "s1": "Selecciona un sistema",
+      "d1": "Elige la versión de SO deseada (Windows o macOS) y establece el porcentaje inicial de ejecución.",
+      "s2": "Ajusta la velocidad",
+      "d2": "Establece el tiempo que tarda el progreso en llegar al 100% para que la simulación parezca lo más real posible.",
+      "s3": "Inicia la broma",
+      "d3": "Expande a pantalla completa y deja el ordenador. Ideal para bromas inofensivas a colegas o amigos."
+    },
+    "default": {
+      "s1": "Configura el efecto",
+      "d1": "Usa el panel de control a la derecha para cambiar los parámetros de visualización de {tool}.",
+      "s2": "Vista previa",
+      "d2": "Todos los cambios se aplican instantáneamente en la ventana de vista previa en el centro.",
+      "s3": "Pantalla completa",
+      "d3": "Haz clic en el botón 'Expandir' para poner {tool} en modo de pantalla completa para una inmersión máxima."
+    }
+  },
   "Footer": {
     "description": "La mejor colección de herramientas en línea para monitores, pantallas e iluminación profesional.",
     "sections": {

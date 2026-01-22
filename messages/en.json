@@ -80,6 +80,32 @@
     },
     "stepDescription": "Adjust the screen parameters in the right panel, choose a suitable color or mode, and go full screen."
   },
+  "StepTemplates": {
+    "colors": {
+      "s1": "Choose a shade",
+      "d1": "Use the palette to pick the perfect {tool} or set your own custom color via HEX code.",
+      "s2": "Set the resolution",
+      "d2": "Select the resolution (1080p, 2K, or 4K) that best fits your monitor for high-quality testing.",
+      "s3": "Start the check",
+      "d3": "Expand the screen to full monitor to check for dead pixels or use it as a lighting source."
+    },
+    "updates": {
+      "s1": "Select a system",
+      "d1": "Choose the desired OS version (Windows or macOS) and set the starting completion percentage.",
+      "s2": "Adjust the speed",
+      "d2": "Set the time it takes for progress to reach 100% to make the simulation look as realistic as possible.",
+      "s3": "Launch the prank",
+      "d3": "Go full screen and leave the computer. Perfect for harmless pranks on friends or colleagues."
+    },
+    "default": {
+      "s1": "Adjust the effect",
+      "d1": "Use the control panel on the right to change the display parameters of the {tool}.",
+      "s2": "Live Preview",
+      "d2": "All changes are applied instantly in the preview window at the center of the screen.",
+      "s3": "Full Screen",
+      "d3": "Click the 'Expand' button to put the {tool} in full-screen mode for maximum immersion."
+    }
+  },
   "Footer": {
     "description": "The ultimate collection of online tools for monitors, screens, and professional lighting.",
     "sections": {

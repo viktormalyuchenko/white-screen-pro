@@ -58,36 +58,58 @@ const PreviewWrapper = ({ children }: { children: React.ReactNode }) => {
 
 // --- ВСПОМОГАТЕЛЬНЫЕ КОМПОНЕНТЫ ---
 
-const HowToSection = ({ slug, t }: { slug: string; t: any }) => (
-  <section className="mt-24 border-t border-slate-100 pt-20">
-    <h2 className="text-3xl font-black mb-12 text-center text-slate-800">
-      {t("Seo.howToTitle")}
-    </h2>
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-      {[1, 2, 3].map((i) => {
-        const useCaseKey = `Seo.${slug}.useCase${i}`;
-        const useCaseTitle = t.has(useCaseKey) ? t(useCaseKey) : `Step ${i}`;
+const HowToSection = ({
+  slug,
+  currentCat,
+  t,
+}: {
+  slug: string;
+  currentCat: string;
+  t: any;
+}) => {
+  const toolName = t.has(`Tools.${slug}`)
+    ? t(`Tools.${slug}`)
+    : slug.replace(/-/g, " ");
 
-        return (
-          <div
-            key={i}
-            className="bg-white p-8 rounded-[2.5rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all"
-          >
-            <div className="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center font-black text-2xl mb-8">
-              {i}
+  return (
+    <section className="mt-24 border-t border-slate-100 pt-20">
+      <h2 className="text-3xl font-black mb-12 text-center text-slate-800">
+        {t("Seo.howToTitle")}
+      </h2>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {[1, 2, 3].map((i) => {
+          // Определяем, какую ветку шаблонов брать (цвета, обновления или дефолт)
+          const catKey = t.has(`StepTemplates.${currentCat}.s${i}`)
+            ? currentCat
+            : "default";
+
+          // Подставляем название инструмента в шаблон
+          const title = t(`StepTemplates.${catKey}.s${i}`, { tool: toolName });
+          const description = t(`StepTemplates.${catKey}.d${i}`, {
+            tool: toolName,
+          });
+
+          return (
+            <div
+              key={i}
+              className="bg-white p-8 rounded-[2.5rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all"
+            >
+              <div className="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center font-black text-2xl mb-8">
+                {i}
+              </div>
+              <h3 className="text-xl font-extrabold mb-4 text-slate-800">
+                {title}
+              </h3>
+              <p className="text-slate-500 leading-relaxed text-sm">
+                {description}
+              </p>
             </div>
-            <h3 className="text-xl font-extrabold mb-4 text-slate-800">
-              {useCaseTitle}
-            </h3>
-            <p className="text-slate-500 leading-relaxed text-sm">
-              {t("Seo.stepDescription")}
-            </p>
-          </div>
-        );
-      })}
-    </div>
-  </section>
-);
+          );
+        })}
+      </div>
+    </section>
+  );
+};
 
 const AllToolsGrid = ({
   currentSlug,
@@ -556,33 +578,16 @@ export default function ToolContent({
 
         {/* --- SEO БЛОКИ --- */}
         <div className="max-w-[1000px] mx-auto mt-32">
-          <article className="mt-40 border-t border-slate-100 pt-24">
-            <div className="max-w-4xl">
-              <div className="inline-block px-4 py-1.5 bg-blue-50 text-blue-600 rounded-lg text-[10px] font-black uppercase tracking-[0.2em] mb-6">
-                Professional Utility
-              </div>
-              <h2 className="text-5xl md:text-7xl font-[1000] tracking-tighter text-slate-900 mb-10 leading-[0.9] uppercase">
-                {toolName} <span className="text-slate-200">/</span> <br />
-                <span className="text-blue-600">
-                  {t("ToolPage.onlineTool")}
-                </span>
-              </h2>
-
-              <div className="relative mb-16">
-                <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-blue-600 rounded-full" />
-                <p className="text-xl md:text-3xl text-slate-500 leading-relaxed font-medium pl-10 italic tracking-tight">
-                  {seoDescription}
-                </p>
-              </div>
-
-              {/* Дополнительный текст из JSON */}
-              <div className="pl-10 text-lg text-slate-400 leading-relaxed max-w-2xl font-medium">
-                {t("Seo.additionalInfo")}
-              </div>
-            </div>
+          <article className="mt-32 pt-16 border-t border-slate-100">
+            <h2 className="text-3xl font-black text-slate-900 mb-6 tracking-tight">
+              {toolName} — {t("ToolPage.onlineTool")}
+            </h2>
+            <p className="text-lg text-slate-600 leading-relaxed max-w-4xl">
+              {seoDescription}
+            </p>
           </article>
 
-          <HowToSection slug={slug} t={t} />
+          <HowToSection slug={slug} currentCat={currentCat} t={t} />
 
           <div className="mt-32 bg-slate-900 rounded-[3rem] p-10 md:p-16 text-white overflow-hidden relative">
             <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
