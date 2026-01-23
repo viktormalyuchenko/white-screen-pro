@@ -57,7 +57,41 @@
     "bsod": "Pantalla Azul"
   },
   "Seo": {
-    "defaultText": "Nuestro servicio proporciona una herramienta profesional de pantalla completa para configurar y probar su monitor. Úselo para buscar píxeles muertos, calibrar el color o как fuente de luz suave.",
+    "defaultText": "Herramienta profesional de pantalla completa para configurar и probar su monitor. Úsela para buscar píxeles muertos, calibrar el color o como fuente de luz suave.",
+    "titles": {
+      "white-screen": "Pantalla blanca online — Prueba de píxeles e iluminación",
+      "black-screen": "Pantalla negra online — Prueba de fugas de luz y OLED",
+      "red-screen": "Pantalla roja online — Prueba de color de monitor",
+      "green-screen": "Pantalla verde online — Prueba de monitor",
+      "blue-screen": "Pantalla azul online — Prueba de monitor",
+      "yellow-screen": "Pantalla amarilla online — Fondo brillante para iluminación",
+      "orange-screen": "Pantalla naranja online — Luz cálida para video",
+      "pink-screen": "Pantalla rosa online — Fondo estético de color",
+      "purple-screen": "Pantalla morada online — Luz ambiental atmosférica",
+      "zoom-screen": "Luz para Zoom — Iluminación perfecta para videollamadas",
+      "windows-11-update": "Simulador de actualización Windows 11 — Broma a pantalla completa",
+      "windows-10-update": "Simulador de actualización Windows 10 — Broma a pantalla completa",
+      "macos-update": "Pantalla de actualización macOS online — Broma realista",
+      "ubuntu-update": "Simulador de actualización Ubuntu — Broma de sistema",
+      "matrix": "Salvapantallas Matrix online — Lluvia digital a pantalla completa",
+      "clock": "Reloj digital online — Reloj de pantalla completa para PC",
+      "flip-clock": "Reloj Flip online — Reloj retro a pantalla completa",
+      "virus": "Pantalla de virus — Broma de sistema infectado online",
+      "bsod": "Pantalla azul de la muerte (BSOD) online — Simulador de errores",
+      "broken-screen": "Pantalla rota broma — Simulación de grietas en monitor",
+      "insects": "Insectos en pantalla — Broma realista con cucarachas",
+      "white-noise": "Ruido blanco TV — Efecto de televisión antigua online",
+      "dvd": "Logotipo de DVD rebotando — Salvapantallas clásico online"
+    },
+    "descriptions": {
+      "white-screen": "Pantalla blanca pura en resolución 4K. Úsela para encontrar píxeles muertos, limpiar su monitor o como softbox para selfies y Zoom.",
+      "black-screen": "Pantalla negra pura para su monitor. Ayuda a verificar las fugas de luz (backlight bleeding) y es perfecta para paneles OLED.",
+      "windows-11-update": "Animación realista de actualización de Windows 11. Configure el progreso y póngala en pantalla completa para bromear con sus colegas.",
+      "matrix": "Efecto clásico de lluvia de códigos verdes de la película Matrix. Velocidad и color personalizables. Perfecto para fondos.",
+      "bsod": "Todos los tipos de pantallas azules de la muerte: Windows 11, 10, 7 и macOS. El simulador de errores de sistema más convincente para bromas.",
+      "insects": "Cucarachas и moscas reales arrastrándose por su monitor. Elija la cantidad и inicie la broma más molesta del mundo.",
+      "broken-screen": "Grietas y fugas de matriz realistas. Simule una pantalla rota en su monitor o smartphone con un solo clic."
+    },
     "howToTitle": "Cómo usar esta herramienta",
     "faqTitle": "Preguntas y Respuestas",
     "white-screen": {

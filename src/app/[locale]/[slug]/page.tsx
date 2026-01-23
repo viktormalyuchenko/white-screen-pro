@@ -2,6 +2,7 @@ import { COLOR_SCREENS } from "@/lib/colors";
 import { CATEGORIES } from "@/lib/colors";
 import ToolContent from "./ToolContent";
 import { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
@@ -23,51 +24,41 @@ export async function generateStaticParams() {
 // 2. Генерация метатегов (SEO)
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, locale } = await params;
+  const t = await getTranslations({ locale });
 
-  const titles: Record<string, any> = {
-    ru: {
-      "white-screen": "Белый экран онлайн",
-      matrix: "Эффект Матрицы",
-      dvd: "Летающий DVD",
-      "hacker-typer": "Типограф Хакера",
-      insects: "Насекомые",
-      "windows-11-update": "Симулятор обновления Windows 11 онлайн",
-      "windows-10-update": "Симулятор обновления Windows 10 онлайн",
-      "macos-update": "Экран обновления macOS онлайн",
-      "ubuntu-update": "Симулятор обновления Ubuntu",
-      "white-noise": "Белый шум",
-    },
-    en: {
-      "white-screen": "White Screen Online",
-      matrix: "Matrix Rain Effect",
-      dvd: "DVD Bouncing Logo",
-      "hacker-typer": "Hacker Typer",
-      insects: "Insects",
-      "windows-update": "Windows Update",
-      "white-noise": "White Noise",
-      "windows-11-update": "Fake Windows 11 Update Screen",
-      "windows-10-update": "Fake Windows 10 Update Screen",
-      "macos-update": "Fake macOS Update Screen",
-      "ubuntu-update": "Fake Ubuntu Update Screen",
-    },
-    es: {
-      "white-screen": "Pantalla Blanca en Línea",
-      matrix: "Efecto Lluvia de Matrix",
-      dvd: "Logo DVD Rebotando",
-      "hacker-typer": "Escritor Hacker",
-      insects: "Insectos",
-      "windows-update": "Actualización de Windows",
-      "white-noise": "Ruido Blanco",
-      "windows-11-update": "Simulador de Actualización de Windows 11",
-      "windows-10-update": "Simulador de Actualización de Windows 10",
-      "macos-update": "Simulador de Actualización de macOS",
-      "ubuntu-update": "Simulador de Actualización de Ubuntu",
-    },
-  };
+  const titleKey = `Seo.titles.${slug}`;
+  const pageTitle = t.has(titleKey)
+    ? t(titleKey)
+    : `${t(`Tools.${slug}`)} | Screen.Viktoor`;
+
+  const descSpecificKey = `Seo.descriptions.${slug}`;
+  const descAltKey = `Seo.${slug}.text`;
+
+  let pageDesc = t("Seo.defaultText");
+  if (t.has(descSpecificKey)) {
+    pageDesc = t(descSpecificKey);
+  } else if (t.has(descAltKey)) {
+    pageDesc = t(descAltKey);
+  }
 
   return {
-    title: titles[locale]?.[slug] || `${slug} - Screen Tool`,
-    description: `Professional full-screen utility for ${slug}. Free, no registration.`,
+    metadataBase: new URL("https://screen.viktoor.ru"),
+
+    title: pageTitle,
+    description: pageDesc,
+    openGraph: {
+      title: pageTitle,
+      description: pageDesc,
+      images: [`/previews/${slug}.png`],
+      type: "website",
+    },
+    alternates: {
+      languages: {
+        ru: `/ru/${slug}`,
+        en: `/en/${slug}`,
+        es: `/es/${slug}`,
+      },
+    },
   };
 }
 

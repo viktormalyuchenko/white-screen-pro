@@ -57,7 +57,41 @@
     "bsod": "Blue Screen of Death"
   },
   "Seo": {
-    "defaultText": "Our service provides a professional full-screen tool for configuring and testing your monitor. Use it for dead pixel search, color calibration, or as a soft light source.",
+    "defaultText": "Professional full-screen tool for monitor setup and testing. Use it for dead pixel detection, color calibration, or as a soft light source.",
+    "titles": {
+      "white-screen": "White Screen Online - Full Screen for Monitor Test & Lighting",
+      "black-screen": "Black Screen Online - Check for Light Bleeding & Dead Pixels",
+      "red-screen": "Red Screen Online - Full Screen Color Test",
+      "green-screen": "Green Screen Online - Full Screen Color Test",
+      "blue-screen": "Blue Screen Online - Full Screen Color Test",
+      "yellow-screen": "Yellow Screen Online - Bright Background for Lighting",
+      "orange-screen": "Orange Screen Online - Warm Light for Video Calls",
+      "pink-screen": "Pink Screen Online - Aesthetic Color Background",
+      "purple-screen": "Purple Screen Online - Atmospheric Ambient Light",
+      "zoom-screen": "Zoom Lighting Screen - Best Light for Video Meetings",
+      "windows-11-update": "Fake Windows 11 Update Screen - Full Screen Prank",
+      "windows-10-update": "Fake Windows 10 Update Screen - Full Screen Prank",
+      "macos-update": "Fake macOS Update Screen - Realistic Prank Online",
+      "ubuntu-update": "Fake Ubuntu Update Screen - System Update Simulation",
+      "matrix": "Matrix Rain Screensaver - Digital Code Effect Online",
+      "clock": "Digital Clock Online - Full Screen Clock for PC",
+      "flip-clock": "Flip Clock Online - Retro Full Screen Clock",
+      "virus": "Fake Virus Alert Screen - System Infected Prank",
+      "bsod": "Blue Screen of Death (BSOD) Simulator - Fake Error Screen",
+      "broken-screen": "Broken Screen Prank - Realistic Cracked Display Simulation",
+      "insects": "Insects on Screen Prank - Moving Cockroaches Online",
+      "white-noise": "TV White Noise Online - Static Grain Effect",
+      "dvd": "Bouncing DVD Logo - Classic Floating Screensaver"
+    },
+    "descriptions": {
+      "white-screen": "Pure white screen in 4K resolution. Use it to find dead pixels, clean your display, or as a softbox for selfies and Zoom calls.",
+      "black-screen": "Pure black screen for your monitor. Helps to check for backlight bleeding and is perfect for testing OLED panels.",
+      "windows-11-update": "Realistic Windows 11 update animation. Adjust the progress and go full screen to prank your friends or coworkers.",
+      "matrix": "The classic falling green code effect from The Matrix movie. Customizable speed and color. Perfect for backgrounds.",
+      "bsod": "All types of Blue Screens of Death: Windows 11, 10, 7, and macOS. The most convincing fake system error simulator.",
+      "insects": "Realistic cockroaches and flies crawling on your monitor. Choose the count and start the world's most annoying prank.",
+      "broken-screen": "Realistic cracks and matrix leaks. Simulate a broken screen on your monitor or smartphone with one click."
+    },
     "howToTitle": "How to use this tool",
     "faqTitle": "Questions & Answers",
     "white-screen": {
