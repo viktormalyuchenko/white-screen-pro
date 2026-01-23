@@ -15,8 +15,20 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: `Screen.Viktoor — ${t("heroTitle")}`,
     description: t("heroSubtitle"),
+
+    // ДОБАВЛЯЕМ СЮДА ПОВТОРНО ДЛЯ ГЛАВНОЙ:
+    verification: {
+      google: "Ihz5Cd5vkNkVuh36pZjbyhECtbKBY5oZu7pMs4t5kXU",
+      yandex: "637199ed14533600",
+    },
+
     alternates: {
       canonical: `https://screen.viktoor.ru/${locale}`,
+      languages: {
+        ru: "/ru",
+        en: "/en",
+        es: "/es",
+      },
     },
   };
 }
