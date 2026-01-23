@@ -59,6 +59,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         es: `/es/${slug}`,
       },
     },
+    verification: {
+      google: "Ihz5Cd5vkNkVuh36pZjbyhECtbKBY5oZu7pMs4t5kXU",
+      yandex: "637199ed14533600",
+    },
   };
 }
 
