@@ -4,6 +4,7 @@ import { createNavigation } from "next-intl/navigation";
 export const routing = defineRouting({
   locales: ["en", "ru", "es"],
   defaultLocale: "en",
+  localePrefix: "always",
 });
 
 // Эти функции помогут тебе делать редиректы и ссылки с учетом языка

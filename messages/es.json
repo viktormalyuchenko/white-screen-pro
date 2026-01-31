@@ -184,5 +184,15 @@
     "a2": "Sí, todas las herramientas de nuestro sitio son completamente gratuitas y disponibles sin registro.",
     "q3": "¿Es seguro usar pantallas de bromas?",
     "a3": "Absolutamente. Estos son solo efectos visuales en el navegador que no realizan cambios en su sistema."
+  },
+  "About": {
+    "title": "Sobre Screen.Viktoor",
+    "p1": "Screen.Viktoor es un servicio en línea profesional diseñado para proporcionar a los usuarios herramientas convenientes para trabajar con sus pantallas. Nuestro objetivo es reunir todo lo que necesita en un solo lugar: desde simples rellenos de color hasta complejas simulaciones de sistemas.",
+    "p2": "Estamos desarrollando constantemente el proyecto, agregando nuevos efectos y mejorando los existentes para que pueda probar sus monitores, crear iluminación o realizar bromas inofensivas con la máxima calidad."
+  },
+  "Privacy": {
+    "title": "Política de privacidad",
+    "p1": "Valoramos su privacidad. Screen.Viktoor no recopila, almacena ni transmite datos personales de los usuarios. Todas las herramientas se ejecutan localmente en su navegador.",
+    "p2": "Utilizamos servicios de análisis de terceros (Yandex.Metrika) solo para recopilar datos anónimos sobre el tráfico para mejorar nuestro proyecto. Al utilizar el sitio, usted acepta nuestra política."
   }
 }

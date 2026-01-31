@@ -4,6 +4,8 @@ import { getMessages } from "next-intl/server";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
+import { notFound } from "next/navigation";
+import { routing } from "@/i18n/routing";
 
 const inter = Inter({ subsets: ["latin", "cyrillic"] });
 
@@ -13,6 +15,11 @@ export default async function LocaleLayout(props: {
 }) {
   const params = await props.params;
   const locale = params.locale;
+
+  if (!routing.locales.includes(locale as any)) {
+    notFound();
+  }
+
   const children = props.children;
 
   const messages = await getMessages();

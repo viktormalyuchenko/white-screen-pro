@@ -184,5 +184,15 @@
     "a2": "Yes, all tools on our site are completely free and available without registration.",
     "q3": "Is it safe to use prank screens?",
     "a3": "Absolutely. These are just visual effects in the browser that do not make any changes to your system."
+  },
+  "About": {
+    "title": "About Screen.Viktoor",
+    "p1": "Screen.Viktoor is a professional online service designed to provide users with convenient tools for working with their screens. Our goal is to collect everything you need in one place: from simple color fills to complex system simulations.",
+    "p2": "We are constantly developing the project, adding new effects and improving existing ones so that you can test your monitors, create lighting, or perform harmless pranks with maximum quality."
+  },
+  "Privacy": {
+    "title": "Privacy Policy",
+    "p1": "We value your privacy. Screen.Viktoor does not collect, store, or transmit personal user data. All tools run locally in your browser.",
+    "p2": "We use third-party analytics services (Yandex.Metrika) only to collect anonymous data on traffic to improve our project. By using the site, you agree to our policy."
   }
 }

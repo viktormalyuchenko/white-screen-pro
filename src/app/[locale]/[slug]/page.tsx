@@ -1,4 +1,5 @@
 import { COLOR_SCREENS } from "@/lib/colors";
+import { notFound } from "next/navigation";
 import { CATEGORIES } from "@/lib/colors";
 import ToolContent from "./ToolContent";
 import { Metadata } from "next";
@@ -24,6 +25,13 @@ export async function generateStaticParams() {
 // 2. Генерация метатегов (SEO)
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, locale } = await params;
+
+  const allAllowedSlugs = Object.values(CATEGORIES).flat();
+
+  if (!allAllowedSlugs.includes(slug)) {
+    return { title: "404 - Page Not Found" };
+  }
+
   const t = await getTranslations({ locale });
 
   const titleKey = `Seo.titles.${slug}`;
@@ -69,6 +77,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 // 3. Сама страница (Server Component)
 export default async function Page({ params }: Props) {
   const { slug, locale } = await params;
+
+  const allAllowedSlugs = Object.values(CATEGORIES).flat();
+
+  // ПРОВЕРКА: Если введённого slug нет в списке — показываем 404
+  if (!allAllowedSlugs.includes(slug)) {
+    notFound();
+  }
 
   return <ToolContent slug={slug} locale={locale} />;
 }
